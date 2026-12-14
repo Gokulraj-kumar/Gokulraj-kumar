@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=GOKULRAJKUMAR%20K&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Junior%20AI%20%2F%20ML%20Engineer%20%7C%202026%20Batch%20%7C%20Open%20to%20Opportunities&descAlignY=62&descSize=16)](https://github.com/712922CS019)
+[![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=GOKULRAJKUMAR%20K&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Aspiring%20DataScientist%20%2F%20ML%20Engineer%20%7C%202026%20Batch%20%7C%20Open%20to%20Opportunities&descAlignY=62&descSize=16)](https://github.com/712922CS019)
 
 </div>
 
