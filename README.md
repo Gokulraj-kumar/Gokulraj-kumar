@@ -22,11 +22,11 @@
 
 <img align="right" width="340" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-🎓 Final Year B.E. Computer Science student at *RVS Technical Campus, Coimbatore*
+🎓 B.E. Computer Science graduate(2026) at *RVS Technical Campus, Coimbatore*
 
-🤖 Aspiring *Machine Learning Engineer* passionate about building end-to-end ML solutions
+🤖 Aspiring *Data scientist* passionate about building end-to-end ML solutions
 
-📍 location: *Kotagiri, Tamil Nadu, India*
+📍 location: *chennai|coimbatore, Tamil Nadu, India*
 
 🔭 Currently working on *ML projects* involving classification & regression
 
